@@ -1,1 +1,5 @@
-# Mon Projet - Texte modifié sur branche1
+<<<<<<< HEAD
+
+=======
+# Mon Projet - Texte modifié sur b2
+>>>>>>> b2
